@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdown to PDF on Android — offline, searchable | Markdown Viewer</title>
+<meta name="description" content="Open .md files on Android and save them as searchable PDF or standalone HTML. Works offline, no account, no upload. Free on Google Play.">
+<link rel="canonical" href="https://ywei2027.github.io/markdown-viewer-android/">
+<meta property="og:title" content="Markdown to PDF on Android — offline and searchable">
+<meta property="og:description" content="Read .md files offline and export a searchable PDF or standalone HTML. No account, no ads, no upload.">
+<meta property="og:image" content="feature.png">
+<meta property="og:type" content="website">
+<style>
+  :root { --ink:#222b30; --muted:#5e676b; --brand:#a34f2a; --line:#e4e0d9; --soft:#f7f5f1; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:#fdfcfa; }
+  a { color:var(--brand); }
+  .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+  header { padding:20px 0; border-bottom:1px solid var(--line); background:#fff; }
+  header .wrap { display:flex; align-items:center; gap:10px; font-weight:700; }
+  .mark { width:30px; height:30px; border-radius:9px; background:var(--brand); color:#fff; display:grid; place-items:center; font-size:13px; }
+  h1 { font-size:clamp(30px,5vw,46px); line-height:1.15; letter-spacing:-1px; margin:48px 0 14px; }
+  h1 em { color:var(--brand); font-style:normal; }
+  .lede { font-size:clamp(17px,2.2vw,20px); color:var(--muted); max-width:640px; }
+  .cta { display:inline-flex; align-items:center; gap:10px; margin:26px 0 8px; padding:14px 22px; border-radius:14px;
+         background:var(--brand); color:#fff; font-weight:600; text-decoration:none; }
+  .note { font-size:13px; color:var(--muted); }
+  .shots { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:44px 0; }
+  .shots img { width:100%; border:1px solid var(--line); border-radius:16px; background:#fff; }
+  section { padding:34px 0; border-top:1px solid var(--line); }
+  h2 { font-size:22px; margin:0 0 12px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:18px 20px; }
+  .card h3 { margin:0 0 6px; font-size:16px; }
+  .card p { margin:0; color:var(--muted); font-size:15px; }
+  details { border-bottom:1px solid var(--line); padding:14px 0; }
+  summary { cursor:pointer; font-weight:600; }
+  details p { color:var(--muted); margin:10px 0 0; }
+  footer { padding:36px 0 60px; color:var(--muted); font-size:14px; }
+  @media (max-width:720px) { .shots { grid-template-columns:repeat(2,1fr); } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><span class="mark">MD</span> Markdown Viewer for Android</div></header>
+
+<main class="wrap">
+  <h1>Markdown to PDF<br>on Android, <em>offline</em>.</h1>
+  <p class="lede">Open a <code>.md</code> file and save it as a searchable PDF or a standalone HTML page.
+  No account, no ads, no upload — the document never leaves your phone.</p>
+
+  <a class="cta" href="https://play.google.com/store/apps/details?id=com.mdreader.exporter&referrer=utm_source%3Dlanding%26utm_medium%3Dweb%26utm_campaign%3Dlaunch">Get it on Google Play</a>
+  <p class="note">Free · Android 8.0+ · English, 中文, 日本語, 한국어, Deutsch, Español, Français, Italiano, Português, Bahasa Indonesia</p>
+
+  <div class="shots">
+    <img src="reader.png" alt="Reading a Markdown file with headings, quotes and task lists" loading="lazy">
+    <img src="contents.png" alt="Outline panel to jump between Markdown sections" loading="lazy">
+    <img src="export.png" alt="Export panel with Save as PDF and HTML file options" loading="lazy">
+    <img src="home.png" alt="Home screen with recent files and sample documents" loading="lazy">
+  </div>
+
+  <section>
+    <h2>What it does</h2>
+    <div class="grid">
+      <div class="card"><h3>Reads real Markdown</h3><p>Headings, lists, tables, quotes, task lists and code blocks, with an outline to jump between sections.</p></div>
+      <div class="card"><h3>Searchable PDF</h3><p>A4 or US Letter, generated on the device. Text stays selectable and searchable, including Chinese, Japanese and Korean.</p></div>
+      <div class="card"><h3>Standalone HTML</h3><p>One file with the document styling and supported local images. Open it anywhere or send it on.</p></div>
+      <div class="card"><h3>Private by default</h3><p>No account, no analytics, no document upload. Works in airplane mode.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How to open a .md file on Android</h2>
+    <p>Android has no built-in Markdown viewer, so a <code>.md</code> attachment usually opens as plain text or not at all. There are three ways to read it properly:</p>
+    <ol>
+      <li><strong>Open with:</strong> in your chat app, mail app or file manager, tap the file, choose <em>Open with</em>, and pick <em>Markdown Viewer</em> (listed as MD Reader on the device).</li>
+      <li><strong>Share:</strong> use <em>Share file</em> and send it to Markdown Viewer (MD Reader). The reader opens on the document immediately.</li>
+      <li><strong>From the app:</strong> tap <em>Open a Markdown file</em> and pick the file with the system picker. If an app cannot hand over the file, save it to Downloads first.</li>
+    </ol>
+    <p class="note">Markdown files that arrive from AI chat tools, GitHub READMEs and team handoffs work the same way.</p>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <details><summary>Does it work without internet?</summary><p>Yes. Reading, search and both exports run on the device. The app does not request the internet permission.</p></details>
+    <details><summary>Can I copy text out of the PDF?</summary><p>Yes. The PDF contains a real text layer, so you can select and search it in any PDF reader. Ligatures are disabled so words like “Offline” stay searchable.</p></details>
+    <details><summary>Are my files uploaded anywhere?</summary><p>No. The app has no account system and no network access. Exports are written to the location you choose with the system file picker.</p></details>
+    <details><summary>Why do images next to my Markdown file not appear?</summary><p>For privacy, a single file import does not grant access to its folder. Use <em>Open a folder with assets</em> and pick the folder that contains both the Markdown file and its images.</p></details>
+    <details><summary>Is it free?</summary><p>Yes, with no ads and no in-app purchases.</p></details>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>Markdown Viewer for Android · <a href="https://play.google.com/store/apps/details?id=com.mdreader.exporter">Google Play</a></p>
+  <p>This page describes the published app. Screenshots are from the release build.</p>
+</footer>
+</body>
+</html>
