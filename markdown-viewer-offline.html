@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Offline Markdown viewer for Android — no account, no upload | Markdown Viewer</title>
+<meta name="description" content="A Markdown reader that works in airplane mode, asks for no account and requests no internet permission. What it renders, what it does not, and its limits.">
+<link rel="canonical" href="https://ywei2027.github.io/markdown-viewer-android/markdown-viewer-offline.html">
+<style>
+  :root { --ink:#222b30; --muted:#5e676b; --brand:#a34f2a; --line:#e4e0d9; --soft:#f7f5f1; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:17px/1.68 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:#fdfcfa; }
+  a { color:var(--brand); }
+  .wrap { max-width:820px; margin:0 auto; padding:0 20px; }
+  header { padding:18px 0; border-bottom:1px solid var(--line); background:#fff; }
+  header .wrap { display:flex; align-items:center; gap:10px; font-weight:700; }
+  .mark { width:30px; height:30px; border-radius:9px; background:var(--brand); color:#fff; display:grid; place-items:center; font-size:13px; }
+  h1 { font-size:clamp(28px,4.6vw,40px); line-height:1.18; letter-spacing:-.8px; margin:44px 0 14px; }
+  h2 { font-size:22px; margin:34px 0 10px; }
+  h3 { font-size:18px; margin:24px 0 8px; }
+  p, li { color:#313a3f; }
+  .lede { font-size:19px; color:var(--muted); }
+  .cta { display:inline-flex; gap:10px; margin:22px 0 6px; padding:13px 20px; border-radius:13px; background:var(--brand); color:#fff; font-weight:600; text-decoration:none; }
+  .note { font-size:14px; color:var(--muted); }
+  ol, ul { padding-left:22px; }
+  li { margin:7px 0; }
+  .shot { width:100%; max-width:300px; border:1px solid var(--line); border-radius:14px; background:#fff; margin:14px 0; }
+  footer { margin-top:46px; padding:26px 0 60px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<header><div class="wrap"><span class="mark">MD</span> <a href="index.html" style="color:inherit;text-decoration:none">Markdown Viewer for Android</a></div></header>
+<main class="wrap">
+
+<h1>An offline Markdown viewer for Android</h1>
+<p class="lede">Reading a document should not require a connection, an account, or trusting a server with the file. This reader runs entirely on the device.</p>
+
+<h2>What “offline” means here</h2>
+<ul>
+  <li>The app does not request the internet permission, so it cannot upload a document even if it wanted to.</li>
+  <li>There is no account, no sign-in and no analytics.</li>
+  <li>Reading, the outline, and PDF and HTML export all run locally.</li>
+</ul>
+<p>That also makes the limits predictable: remote images and remote stylesheets are not fetched, so a document that relies on them shows the local parts only.</p>
+
+<h2>What it renders</h2>
+<ul>
+  <li>CommonMark plus tables, task lists and strikethrough.</li>
+  <li>Code blocks with horizontal scrolling rather than wrapped text.</li>
+  <li>Wide tables that scroll inside the document instead of stretching the page.</li>
+  <li>A table of contents built from headings, and a switch to the raw Markdown.</li>
+</ul>
+
+<h2>Export without a printer</h2>
+<p>PDF export uses the device’s own document API, not the Android print dialog. You choose A4 or US Letter and a destination, and the file is written once. The same content can be saved as a standalone HTML file with the styling and any local images embedded.</p>
+
+<h2>Honest limits</h2>
+<ul>
+  <li>Documents up to 256 KiB. Larger files are rejected rather than truncated.</li>
+  <li>No editor, no sync, no knowledge base. It reads and exports.</li>
+  <li>Relative images need you to grant the containing folder once per session.</li>
+  <li>Front-matter at the top of a file is shown as code, not parsed as configuration.</li>
+  <li>Formulas, Mermaid and raw HTML are shown as text by design.</li>
+</ul>
+
+<h2>Who it is for</h2>
+<p>People who receive <code>.md</code> files rather than write them: notes exported from AI tools, READMEs from a repository, handoffs and specs from a colleague. If you need an editor or a sync client, use one — this app stays small on purpose.</p>
+
+<p><a class="cta" href="https://play.google.com/store/apps/details?id=com.mdreader.exporter&referrer=utm_source%3Dlanding%26utm_medium%3Dweb%26utm_campaign%3Doffline">Get Markdown Viewer</a></p>
+<p class="note">Free · Android 8.0+ · No internet permission.</p>
+
+</main>
+<footer class="wrap">
+  <p><a href="index.html">Markdown Viewer for Android</a> · <a href="open-md-file-android.html">Open .md on Android</a> · <a href="chatgpt-markdown-to-pdf.html">AI export to PDF</a> · <a href="markdown-viewer-offline.html">Offline viewer</a></p>
+  <p><a href="https://play.google.com/store/apps/details?id=com.mdreader.exporter">Get it on Google Play</a> — free, no account, no ads.</p>
+</footer>
+</body>
+</html>
